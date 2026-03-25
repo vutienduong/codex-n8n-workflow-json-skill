@@ -1,0 +1,4 @@
+interface:
+  display_name: "n8n Workflow JSON"
+  short_description: "Edit and debug exported n8n workflows"
+  default_prompt: "Use $n8n-workflow-json to inspect this exported n8n workflow JSON, propose a safe fix, and update the file in place."
